@@ -1,0 +1,7 @@
+logs/
+__pycache__/
+.env*
+# Task specs describe real projects (often private) and this repo may be public: only the examples are tracked.
+tasks/*
+!tasks/_smoke/
+!tasks/_example/
