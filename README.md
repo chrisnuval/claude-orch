@@ -13,7 +13,7 @@ Claude: task spec ──► run_worker.py ──► opencode run (model tier) in
 ```
 
 ## Start here
-- **On a new machine,** tell Claude: *"Clone https://github.com/hannibalxc/claude-orch and set it up by following
+- **On a new machine,** tell Claude: *"Clone https://github.com/tradedistrict/claude-orch and set it up by following
   its AGENTS.md."* You will be asked to sign in to OpenRouter and GitHub yourself.
 - [SETUP.md](SETUP.md): install and smoke test.
 - [AGENTS.md](AGENTS.md): rules for the lead agent.
