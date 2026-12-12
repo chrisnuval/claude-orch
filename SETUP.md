@@ -17,7 +17,7 @@ On macOS use Homebrew for the same tools. Task `checks` call `python`, so make s
 
 ## 2. Clone
 
-    git clone https://github.com/chrisnuval/claude-orch
+    git clone https://github.com/hannibalxc/claude-orch
     cd claude-orch
 
 ## 3. Sign in (the human does this; the agent must not handle the keys)
